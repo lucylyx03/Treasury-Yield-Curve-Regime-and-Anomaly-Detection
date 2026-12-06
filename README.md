@@ -1,6 +1,6 @@
 <div align="center">
 
-# Treasury Yield Curve Risk Framework
+# Treasury Yield Curve Regime and Anomaly Detection
 ### Factor analysis, regime clustering and tail-event detection for U.S. Treasury yields
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -13,7 +13,7 @@
 
 ---
 
-Machine Learning final project (Group 6). The notebook first teaches Factor Analysis on simulated data with a known structure, then applies it to a real market-risk problem.
+The notebook first demonstrates Factor Analysis on simulated data with a known structure, then applies it to a real market-risk problem.
 
 ## What it does
 
@@ -111,7 +111,7 @@ Before touching real data, the notebook generates 500 observations from 3 known 
 ## Repository structure
 
 ```text
-Treasury-Yield-Curve-Risk-Framework/
+Treasury-Yield-Curve-Regime-and-Anomaly-Detection/
 ├── Treasury_Yield_Curve_Risk_Framework.ipynb   # full analysis, saved with outputs
 ├── data/                                       # FRED daily yields, one CSV per maturity (DGS1MO ... DGS30)
 ├── docs/
